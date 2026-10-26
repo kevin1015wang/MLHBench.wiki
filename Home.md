@@ -60,3 +60,9 @@ You'll need to register how the MLH prize categories are represented in the CSV 
     <td><img height="250" alt="SCR-20261025-qram" src="https://github.com/user-attachments/assets/3df4b5cc-d8e0-46e0-9449-7cc32758d358" /></td>
   </tr>
 </table>
+
+Most MLH tracks are pre-loaded, but you'll need to attach the prize categories from the DevPost to the MLH track. After importing the event's Devpost CSV into Bench and creating the event, 
+
+
+If a track doesn't exist, click on "New Prize Category" at the upper right and follow the prompts.
+
