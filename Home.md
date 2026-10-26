@@ -26,9 +26,25 @@ Attach that key to your account at https://mlhbench.kevindw.dev/settings
 
 ## Get Devpost Project CSV
 
-Go to the event's Devpost page and go to "Manage" at the top of the page.
+Go to the event's Devpost page and go to "Manage" at the top of the page. Then under the Metrics tab then select "Projects data" and "Include" for "Personally identifiable information".
 
-<img height="250" alt="SCR-20261025-pxgq" src="https://github.com/user-attachments/assets/25b5b5fc-3334-4757-bdd9-258ee40a254a" />
+<p>
+  <img height="250" alt="SCR-20261025-pxgq" src="https://github.com/user-attachments/assets/25b5b5fc-3334-4757-bdd9-258ee40a254a" align="middle" />
+  &nbsp;&nbsp;➡️&nbsp;&nbsp;
+  <img height="250" alt="SCR-20261025-pzfi" src="https://github.com/user-attachments/assets/326d44f5-e33d-4d64-a771-e15f96ed40e6" align="middle" />
+</p>
 
-<img height="250" alt="SCR-20261025-pzfi" src="https://github.com/user-attachments/assets/326d44f5-e33d-4d64-a771-e15f96ed40e6" />
+## Create a New Event in Bench
 
+Create a new event on Bench by clicking on the "New Event" button at the top right of the Bench home page. 
+
+<img height="250" alt="SCR-20261025-qcem" src="https://github.com/user-attachments/assets/4b40f852-ac81-42a6-b82d-e5f1fc79e2b3" />
+
+Follow the prompts on the pop-up.
+
+1. Drag the CSV file from Devpost into the first field
+2. Chooses the Prize Categories column that contain the projects' MLH prize categories. Usually it's under the "Opt-in Prize Categories" column but if it's different choose the correct column.
+
+<img height="250" alt="SCR-20261025-qest" src="https://github.com/user-attachments/assets/b3633e5b-885d-40fc-9cfb-05ac6ee7d4b4" />
+
+3. Click "Create Event"
