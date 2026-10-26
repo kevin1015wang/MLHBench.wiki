@@ -40,11 +40,23 @@ Create a new event on Bench by clicking on the "New Event" button at the top rig
 
 <img height="250" alt="SCR-20261025-qcem" src="https://github.com/user-attachments/assets/4b40f852-ac81-42a6-b82d-e5f1fc79e2b3" />
 
-Follow the prompts on the pop-up.
+**Follow the prompts on the pop-up.**
 
 1. Drag the CSV file from Devpost into the first field
 2. Chooses the Prize Categories column that contain the projects' MLH prize categories. Usually it's under the "Opt-in Prize Categories" column but if it's different choose the correct column.
 
-<img height="250" alt="SCR-20261025-qest" src="https://github.com/user-attachments/assets/b3633e5b-885d-40fc-9cfb-05ac6ee7d4b4" />
+   <img height="250" alt="SCR-20261025-qest" src="https://github.com/user-attachments/assets/b3633e5b-885d-40fc-9cfb-05ac6ee7d4b4" />
 
 3. Click "Create Event"
+
+## Set up Prize Categories
+
+You'll need to register how the MLH prize categories are represented in the CSV file. However, Bench helps with that through the Prize Category Management page. Find it under your profile dropdown.
+
+<table>
+  <tr>
+    <td><img height="250" alt="SCR-20261025-qqbn" src="https://github.com/user-attachments/assets/a066edc7-d4a4-4dc6-83f4-83872e4b9ca1" /></td>
+    <td valign="middle" align="center">➡️</td>
+    <td><img height="250" alt="SCR-20261025-qram" src="https://github.com/user-attachments/assets/3df4b5cc-d8e0-46e0-9449-7cc32758d358" /></td>
+  </tr>
+</table>
